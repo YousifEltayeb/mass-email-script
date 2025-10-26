@@ -1,0 +1,40 @@
+# Environment variables
+.env
+
+# Personal data files
+*.pdf
+*.csv
+recipients.csv
+cv.pdf
+certificate.pdf
+cover_letter_template.md
+email_body.md
+
+# Python virtual environment
+email_env/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Node modules
+node_modules/
+
+# Temporary files
+temp_*
+*.tmp
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~

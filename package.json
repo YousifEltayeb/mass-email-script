@@ -1,0 +1,20 @@
+{
+  "name": "mass-email-script",
+  "version": "1.0.0",
+  "description": "Automated email sender for personalized bulk emails with attachments",
+  "main": "send_applications.js",
+  "scripts": {
+    "start": "node send_applications.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": ["email", "automation", "bulk-email", "nodemailer", "job-application"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "csv-parser": "^3.2.0",
+    "dotenv": "^16.0.0",
+    "marked": "^16.2.0",
+    "nodemailer": "^7.0.5",
+    "puppeteer": "^24.17.0"
+  }
+}
